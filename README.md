@@ -1,7 +1,7 @@
 # Cast
 
 <p align="center">
-  <img src="assets/Frame%202.svg" alt="cast logo" width="160">
+  <img src="assets/logo.svg" alt="cast logo" width="160">
 </p>
 
 A minimal C++20 starter for interactive console apps with custom commands.
