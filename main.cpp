@@ -1,9 +1,10 @@
-#include "app/app.h"
+#include "app/commands.h"
 #include "core/EventLoop/event_loop.h"
 
 int main() {
-    App app;
+    Dispatcher dispatcher("/");
+    registerCommands(dispatcher);
 
     EventLoop loop;
-    loop.run(app);
+    loop.run(dispatcher);
 }

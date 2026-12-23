@@ -7,8 +7,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_subdirectory(core)
 add_subdirectory(app)
 
-add_executable(code_mentor main.cpp)
-target_link_libraries(code_mentor PRIVATE App EventLoop)
+add_executable(cast main.cpp)
+target_link_libraries(cast PRIVATE App EventLoop)
 
 include(CTest)
 if(BUILD_TESTING)
