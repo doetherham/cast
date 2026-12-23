@@ -2,7 +2,6 @@
 
 #include "event_loop.h"
 #include "../CLI/cli.h"
-#include "../../app/agent/Agent.h"
 
 void EventLoop::run(IHandler& handler) {
     while (true) {
