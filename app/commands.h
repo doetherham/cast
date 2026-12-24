@@ -1,4 +1,4 @@
 #pragma once
-#include "../core/Dispatcher/dispatcher.h"
+#include "../core/dispatcher.h"
 
 void registerCommands(Dispatcher& dispatcher);

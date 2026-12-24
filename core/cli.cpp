@@ -1,5 +1,5 @@
 #include "cli.h"
-#include "../DTO/messages.h"
+#include "messages.h"
 
 #include <iostream>
 

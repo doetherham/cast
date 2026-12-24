@@ -1,6 +1,6 @@
 #pragma once
 
-#include "../../core/DTO/messages.h"
+#include "../../core/messages.h"
 
 class Agent {
 public:

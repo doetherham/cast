@@ -1,7 +1,7 @@
 #include <iostream>
 
 #include "event_loop.h"
-#include "../CLI/cli.h"
+#include "cli.h"
 
 void EventLoop::run(IHandler& handler) {
     while (true) {

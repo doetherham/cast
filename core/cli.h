@@ -1,7 +1,7 @@
 #pragma once
 
 #include <string>
-#include "../DTO/messages.h"
+#include "messages.h"
 
 class CLI {
     public:
