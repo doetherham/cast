@@ -1,5 +1,6 @@
 #include "app/commands.h"
 #include "core/event_loop.h"
+#include "core/dispatcher.h"
 
 int main() {
     Dispatcher dispatcher("/");

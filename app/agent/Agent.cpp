@@ -1,4 +1,5 @@
 #include "Agent.h"
+#include "core/messages.h"
 
 Response Agent::process(const Request& request) {
     if (request.text.empty()) {

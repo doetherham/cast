@@ -1,6 +1,7 @@
 #pragma once
 
-#include "core/messages.h"
+struct Response;
+struct Request;
 
 class Agent {
 public:

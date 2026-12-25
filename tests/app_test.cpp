@@ -1,7 +1,8 @@
 #include <iostream>
 #include <stdexcept>
 #include <string>
-#include "../app/commands.h"
+#include "app/commands.h"
+#include "core/dispatcher.h"
 
 int failed = 0;
 
